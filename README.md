@@ -2,7 +2,7 @@
 
 > A minimalist bookmark launcher for Firefox.
 
-![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/nikooozzz/bookswift/release) ![Mozilla Add-on Version](https://img.shields.io/amo/v/:84d0309fe62f4014a262) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/nikooozzz/bookswift/release) ![Mozilla Add-on Users](https://img.shields.io/amo/users/bookswift%40nikoware.local?logo=firefoxbrowser&label=AMO&color=lime) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 *Our official docs exist at https://nikooozzz.github.io/bookswift*.
 
