@@ -44,12 +44,10 @@
       const items = launcherEl.querySelectorAll('.bsl-item');
       if (e.key === 'ArrowDown') {
         e.preventDefault();
-        selectedIndex = (selectedIndex + 1) % Math.max(items.length, 1);
-        updateSelection(items);
+        moveSelection(1, items);
       } else if (e.key === 'ArrowUp') {
         e.preventDefault();
-        selectedIndex = (selectedIndex - 1) % Math.max(items.length, 1);
-        updateSelection(items);
+        moveSelection(-1, items);
       } else if (e.key === 'Enter' && items[selectedIndex]) {
         e.preventDefault();
         const url = items[selectedIndex].dataset.url;
@@ -102,6 +100,15 @@
 
       listEl.appendChild(item);
     });
+  }
+
+  function moveSelection(direction, items) {
+    if (items.length === 0) return;
+
+    selectedIndex =
+      (selectedIndex + direction + items.length) % items.length;
+
+    updateSelection(items);
   }
 
   function updateSelection(items) {
